@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Edishin Casildo, AI ads editor</title>
+<meta name="description" content="Edishin Casildo makes AI video ads for Meta campaigns, from the first shot to the final cut.">
+<meta property="og:title" content="Edishin Casildo, AI ads editor">
+<meta property="og:description" content="AI video ads for Meta campaigns, from the first shot to the final cut.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- The typefaces load beside the page, never in front of it: a slow font server can't leave the screen blank -->
+<link id="type" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=IBM+Plex+Sans:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=IBM+Plex+Sans:wght@400;700&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="style.css">
+<script>
+(root => {
+  const go = () => root.classList.remove('is-waiting');
+  root.classList.add('is-waiting');
+  const type = new Promise(r => document.getElementById('type').addEventListener('load', r))
+    .then(() => Promise.all([document.fonts.load('700 1em "Chakra Petch"', 'I’m'), document.fonts.load('1em "IBM Plex Sans"')]));
+  Promise.race([type, new Promise(r => setTimeout(r, 1200))]).then(go, go);
+})(document.documentElement);
+</script>
+</head>
+<body>
+<div class="sky" aria-hidden="true"><div class="sky__night"></div></div>
+<div class="scrub keep-motion" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <nav class="bar__pill" aria-label="Main">
+    <a class="wordmark" href="#main" aria-label="Edishin Casildo, back to top">Edishin Casildo</a>
+    <a class="bar__link" href="#ads">Ads</a>
+    <a class="bar__link bar__link--wide" href="#services">Services</a>
+    <a class="bar__link bar__link--wide" href="#experience">Experience</a>
+    <a class="bar__link bar__link--act" href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="container">
+    <div class="hero__head">
+      <h1 aria-label="I’m Edishin, your AI ads editor."><span>I’m Edishin,</span> <span>your AI ads editor.</span></h1>
+      <script>
+      // Types the headline. Every letter holds its place from the start and only waits its turn, so nothing around it moves.
+      (h1 => {
+        let at = 350, key;
+        for (const line of h1.children) {
+          const keys = [...line.textContent].map(letter => {
+            const step = letter === ',' ? 340 : 65;
+            key = document.createElement('span');
+            key.className = 'key keep-motion';
+            key.textContent = letter;
+            key.style.cssText = `--at: ${at}ms; --step: ${step}ms`;
+            at += step;
+            return key;
+          });
+          line.setAttribute('aria-hidden', 'true');
+          line.replaceChildren(...keys);
+        }
+        key.classList.add('key--last');
+        h1.classList.add('is-typing');
+      })(document.currentScript.previousElementSibling);
+      </script>
+      <p class="hero__sub"><strong>You have 3 seconds before they scroll. I make them stay.</strong> I bring 5+ years in marketing to every ad I build with AI.</p>
+      <div class="tools">
+        <p id="tools">Tools I use</p>
+        <ul aria-labelledby="tools">
+          <li><img src="logos/higgsfield.svg" alt="" width="20" height="20">Higgsfield</li>
+          <li><img src="logos/seedance.svg" alt="" width="20" height="20">Seedance</li>
+          <li><img src="logos/nano-banana.svg" alt="" width="20" height="20">Nano Banana Pro</li>
+          <li><img src="logos/heygen.png" alt="" width="20" height="20">HeyGen</li>
+          <li><img src="logos/elevenlabs.svg" alt="" width="20" height="20">ElevenLabs</li>
+          <li><img src="logos/kie.png" alt="" width="20" height="20">Kie.ai</li>
+          <li><img src="logos/suno.svg" alt="" width="20" height="20">Suno</li>
+          <li><img src="logos/chatgpt.svg" alt="" width="20" height="20">ChatGPT</li>
+          <li><img src="logos/claude.svg" alt="" width="20" height="20">Claude</li>
+          <li><img src="logos/codex.svg" alt="" width="20" height="20">Codex</li>
+          <li><img src="logos/gemini.svg" alt="" width="20" height="20">Gemini</li>
+          <li><img src="logos/grok.svg" alt="" width="20" height="20">Grok</li>
+          <li><img src="logos/capcut.svg" alt="" width="20" height="20">CapCut</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="stage">
+      <!-- HERO:start -->
+      <div class="screen keep-motion" data-slot="ad-7" data-kind="product"><video src="clips/ad-7.mp4" poster="clips/ad-7.jpg" playsinline controls preload="metadata" aria-label="Stepmom story ad"></video><button class="play" type="button" hidden aria-label="Play Stepmom story ad"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button></div>
+      <!-- HERO:end -->
+      <div class="think">
+        <p class="think__hook">She went through her stepmom’s bathroom, and what she found left her shocked. You want to know what it was. That’s the hook doing its job.</p>
+        <h2>How I think about every ad</h2>
+        <dl>
+          <div><dt>Who is it for?</dt><dd>Each audience gets its own lead, voice and song. What stops a woman in her fifties won’t stop a man in his twenties.</dd></div>
+          <div><dt>What stops them?</dt><dd>A betrayal, a secret, a strange what-if or a straight promise.</dd></div>
+          <div><dt>What keeps them?</dt><dd>Every line gets its own picture, with a feeling you can read.</dd></div>
+          <div><dt>Which hook wins?</dt><dd>I make several for one ad, so you can test them.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ads" id="ads">
+  <div class="container">
+      <!-- ADS:start -->
+      <div class="head"><h2>Animation ads with crazy hooks</h2><p class="lead">“My sister is marrying my ex-husband.” I open on a line so strange or personal that you need to hear the rest. Animation then shows what a camera can’t, like the inside of a body.</p></div>
+      <ul class="reel">
+        <li><div class="screen keep-motion" data-slot="ad-6" data-kind="product"><video src="clips/ad-6.mp4" poster="clips/ad-6.jpg" playsinline controls preload="none" aria-label="3D marriage story"></video><button class="play" type="button" hidden aria-label="Play 3D marriage story"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button></div></li>
+        <li><div class="screen keep-motion" data-slot="ad-1" data-kind="product"><video src="clips/ad-1.mp4" poster="clips/ad-1.jpg" playsinline controls preload="none" aria-label="Sister wedding story ad"></video><button class="play" type="button" hidden aria-label="Play Sister wedding story ad"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button></div></li>
+        <li><div class="screen keep-motion" data-slot="ad-8" data-kind="product"><video src="clips/ad-8.mp4" poster="clips/ad-8.jpg" playsinline controls preload="none" aria-label="X-ray song"></video><button class="play" type="button" hidden aria-label="Play X-ray song"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button></div></li>
+        <li><div class="screen keep-motion" data-slot="ad-9" data-kind="product"><video src="clips/ad-9.mp4" poster="clips/ad-9.jpg" playsinline controls preload="none" aria-label="Crochet song"></video><button class="play" type="button" hidden aria-label="Play Crochet song"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button></div></li>
+      </ul>
+      <div class="head"><h2>Realistic human ads that stay consistent</h2><p class="lead">AI people tend to change between shots. I lock the face, outfit and room for each scene, then check every clip frame by frame, so viewers watch the message and not the mistakes.</p></div>
+      <ul class="reel reel--mixed">
+        <li><div class="screen keep-motion" data-slot="ad-2" data-kind="product"><video src="clips/ad-2.mp4" poster="clips/ad-2.jpg" playsinline controls preload="none" aria-label="AI presenter"></video><button class="play" type="button" hidden aria-label="Play AI presenter"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button></div></li>
+        <li><div class="screen keep-motion" data-slot="ad-3" data-kind="product"><video src="clips/ad-3.mp4" poster="clips/ad-3.jpg" playsinline controls preload="none" aria-label="AI creator demo"></video><button class="play" type="button" hidden aria-label="Play AI creator demo"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button></div></li>
+        <li><div class="screen keep-motion" data-slot="ad-4" data-kind="product"><video src="clips/ad-4.mp4" poster="clips/ad-4.jpg" playsinline controls preload="none" aria-label="Women’s clothing"></video><button class="play" type="button" hidden aria-label="Play Women’s clothing"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button></div></li>
+        <li class="wide"><div class="screen keep-motion screen--wide" data-slot="ad-5" data-kind="product"><video src="clips/ad-5.mp4" poster="clips/ad-5.jpg" playsinline controls preload="none" data-preview="1.8" aria-label="Men’s clothing"></video><button class="play" type="button" hidden aria-label="Play Men’s clothing"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button></div></li>
+      </ul>
+      <div class="head"><h2>Motion graphics that make the offer clear</h2><p class="lead">When words and numbers have to sell, I make them move.</p></div>
+      <ul class="reel reel--pair">
+        <li><div class="screen keep-motion" data-slot="ad-10" data-kind="product"><video src="clips/ad-10.mp4" poster="clips/ad-10.jpg" playsinline controls preload="none" data-preview="0.5" aria-label="Channel Farm outro"></video><button class="play" type="button" hidden aria-label="Play Channel Farm outro"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button></div></li>
+        <li class="wide"><div class="screen keep-motion screen--wide" data-slot="ad-11" data-kind="product"><video src="clips/ad-11.mp4" poster="clips/ad-11.jpg" playsinline controls preload="none" data-preview="0.5" aria-label="Earnings dashboard"></video><button class="play" type="button" hidden aria-label="Play Earnings dashboard"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button></div></li>
+      </ul>
+      <!-- ADS:end -->
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <h2>What you can hand me</h2>
+    <table>
+      <thead><tr><th scope="col">Job</th><th scope="col">What you get</th><th scope="col">Made with</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Video ads for Meta</th><td>Your brief, turned into a finished ad.</td><td>Higgsfield, Seedance, CapCut</td></tr>
+        <tr><th scope="row">UGC-style avatar ads</th><td>Presenter ads without a shoot.</td><td>HeyGen, ElevenLabs</td></tr>
+        <tr><th scope="row">Product images and scenes</th><td>Realistic shots in everyday use.</td><td>Nano Banana Pro, Higgsfield</td></tr>
+        <tr><th scope="row">Songs and sound</th><td>Original AI music and sound design.</td><td>Suno</td></tr>
+        <tr><th scope="row">Email, Shopify and SEO</th><td>Campaigns, flows, listings and blog posts.</td><td>Klaviyo, Omnisend, Shopify</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="words" id="words">
+  <div class="container words__head">
+    <h2>Client reviews</h2>
+    <button class="toggle" type="button" hidden aria-label="Pause the reviews"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path class="toggle__pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/><path class="toggle__play" d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button>
+  </div>
+  <div class="talk">
+    <ul class="talk__row keep-motion">
+      <li class="bubble"><blockquote><p>You’re doing an incredible job and, even though we’re just getting started, I’m already feeling extra space in my days and it’s been huge.</p></blockquote></li>
+      <li class="bubble"><blockquote><p>I think you have a really good balance of asking me questions and doing things yourself.</p></blockquote></li>
+      <li class="bubble"><blockquote><p>It already feels like a total breath of fresh air having you here.</p></blockquote></li>
+      <li class="bubble"><blockquote><p>Been great to work with you so far, you’re doing a great job.</p></blockquote></li>
+      <li class="bubble"><blockquote><p>You’re doing an excellent job and I’m really excited that we’re working together.</p></blockquote></li>
+    </ul>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container">
+    <div class="head">
+      <h2>AI video with a marketer’s eye</h2>
+      <p class="lead">I make AI video ads, from the first shot to the final cut. My background in email marketing, SEO and Shopify for <span class="keep">e-commerce</span> brands shapes how I think about each one: what gets a click and a conversion, not only what looks good.</p>
+    </div>
+    <ol class="path">
+      <li><h3>Email taught me what gets a click</h3><p>A subject line gets one chance to stop someone. So does the first shot of an ad.</p></li>
+      <li><h3>SEO taught me what buyers want</h3><p>Keyword research shows what people are looking for. I build the ad around that.</p></li>
+      <li><h3>Shopify taught me what sells</h3><p>I’ve built product listings, so I know what people need to see before they buy.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="jobs" id="experience">
+  <div class="container">
+    <h2>Where I’ve worked</h2>
+    <ul>
+      <li><div><h3>Raicom LLC</h3><p class="jobs__role">AI Video Ad Creator</p></div><p>Video ads for direct-to-consumer brands on Meta.</p></li>
+      <li><div><h3>Channel Farm</h3><p class="jobs__role">AI Video QA and Operations Assistant</p></div><p>Avatar ads, video checks and an app I built for Instagram carousels.</p></li>
+      <li><div><h3>Betty’s Promos Plus</h3><p class="jobs__role">AI Ads and Content Creator</p></div><p>Realistic product images and lifestyle videos.</p></li>
+      <li><div><h3>Heavenly Boxes</h3><p class="jobs__role">Marketing VA</p></div><p>Email marketing, automated flows and the Shopify store.</p></li>
+      <li><div><h3>Online Helpers</h3><p class="jobs__role">AI Trainer</p></div><p>Refined and labelled AI training data.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container contact__in">
+    <h2>Let’s talk about your next ad</h2>
+    <form class="contact__form" action="mailto:em.casildo@gmail.com" method="post" enctype="text/plain" novalidate>
+      <div class="field">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="name-error">
+        <p class="field__error" id="name-error" data-missing="Add your name."></p>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" maxlength="200" required aria-describedby="email-error">
+        <p class="field__error" id="email-error" data-missing="Add an email I can reply to, like name@company.com."></p>
+      </div>
+      <div class="field field--wide">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" maxlength="1500" required aria-describedby="message-error"></textarea>
+        <p class="field__error" id="message-error" data-missing="Write a short message."></p>
+      </div>
+      <div class="contact__send field--wide">
+        <button class="btn btn--go" type="submit">Send message</button>
+        <p class="contact__help" aria-live="polite">Opens your email app with the message ready to send.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="container foot__in">
+    <p class="foot__name">Edishin Casildo</p>
+    <ul>
+      <li><a href="mailto:em.casildo@gmail.com">em.casildo@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/edishin-casildo/">LinkedIn</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
