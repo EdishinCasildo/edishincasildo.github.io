@@ -156,11 +156,10 @@ blockquote { margin: 0; }
 .path li { position: relative; display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: var(--space-md); padding: var(--space-2xl) var(--space-xl); border-radius: var(--radius-card); }
 .path li:nth-child(1) { z-index: 3; background: var(--color-paper-3); box-shadow: var(--shadow-card); }
 .path li:nth-child(2) { z-index: 2; background: var(--color-sheet); }
-.path li:nth-child(3) { background: var(--color-accent); }
+.path li:nth-child(3) { background: var(--gray); }
 .path li + li { margin-left: calc(-1 * var(--lap)); padding-left: calc(var(--space-xl) + var(--lap)); }
 .path h3 { max-width: 15ch; font-size: var(--text-2xl); line-height: 1.15; }
 .path p { max-width: 34ch; font-size: var(--text-lg); line-height: 1.5; color: var(--color-ink-2); }
-.path li:nth-child(3) h3, .path li:nth-child(3) p { color: var(--color-accent-ink); }
 
 /* Experience */
 .jobs { padding-top: var(--section-gap); }

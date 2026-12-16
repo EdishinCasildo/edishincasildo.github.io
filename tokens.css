@@ -15,7 +15,7 @@
   --color-rule: oklch(90% 0.030 215 / 0.18); --color-sheet: oklch(20% 0.022 232);
   --color-accent: oklch(85% 0.115 200); --color-accent-2: oklch(76% 0.165 54); --color-accent-soft: oklch(85% 0.115 200 / 0.12);
   --color-accent-ink: oklch(17% 0.025 232); --color-focus: oklch(85% 0.115 200);
-  --teal-deep: oklch(42% 0.072 208); --rust: oklch(47% 0.115 42);
+  --gray: oklch(40% 0.018 228); --teal-deep: oklch(42% 0.072 208); --rust: oklch(47% 0.115 42);
   --grid: oklch(90% 0.050 210 / 0.07);
   --sky-night: oklch(14.5% 0.020 232); --sky-night-1: oklch(34% 0.070 208); --sky-night-2: oklch(25% 0.055 240);
   --sky-cobalt: oklch(15% 0.028 250); --sky-cobalt-1: oklch(35% 0.100 250); --sky-cobalt-2: oklch(26% 0.060 225);
