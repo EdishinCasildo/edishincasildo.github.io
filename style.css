@@ -7,7 +7,7 @@
 @import url("./base.css");
 
 body { font-size: 1.0625rem; }
-h1, h2, h3, .bar .wordmark, .think dt, tbody th, .foot__name { font-family: var(--font-display); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); }
+h1, h2, h3, .bar .wordmark, .think dt, tbody th { font-family: var(--font-display); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); }
 
 /* One background for the whole page: app.js lays each part's colours over the last as you scroll */
 .sky { position: fixed; inset: 0; z-index: -1; height: 100lvh; overflow: clip; pointer-events: none; }
@@ -183,12 +183,6 @@ blockquote { margin: 0; }
 .field__error { min-height: 1lh; margin-top: var(--space-2xs); font-size: var(--text-sm); color: var(--color-error); }
 .contact__send { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm) var(--space-lg); }
 .contact__help { color: var(--color-muted); }
-
-.foot { padding-block: var(--space-3xl) var(--space-2xl); }
-.foot__in { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--space-xl); }
-.foot__name { max-width: none; font-size: var(--text-display); line-height: 1; letter-spacing: var(--tracking-display); }
-.foot ul { display: flex; flex-wrap: wrap; gap: var(--space-2xs) var(--space-xl); margin: 0; padding: 0; list-style: none; }
-.foot a { display: inline-flex; align-items: center; min-height: 44px; }
 
 /* Motion. Under reduced motion the ads still grow and the background still changes colour, but nothing slides, drifts or plays by itself.
    1 the headline types itself, letter by letter, with a cursor; everything else on the first screen is simply there.
