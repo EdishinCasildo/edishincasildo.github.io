@@ -255,6 +255,7 @@ blockquote { margin: 0; }
 }
 @media (max-width: 40rem) {
   .hero { --stage-gap: 64px; }
+  .head .lead { text-wrap: pretty; } /* balance stops working past six lines, and these run longer on a phone */
   .bar__pill { width: 100%; gap: var(--space-md); }
   .bar .wordmark { margin-right: auto; font-size: var(--text-md); }
   .bar .bar__link--wide { display: none; }
