@@ -56,14 +56,6 @@
     new IntersectionObserver((list) => { if (!list.at(-1).isIntersecting) reset(); }).observe(el);
   };
 
-  // The headline types itself (index.html sets up the letters)
-  const title = document.querySelector('.hero h1');
-  onArrival(title, () => title.classList.remove('is-held'), () => {
-    title.classList.remove('is-typing');
-    title.getBoundingClientRect(); // so the next line starts it from the first letter
-    title.classList.add('is-typing', 'is-held');
-  });
-
   // The three cards wait as one deck and slide apart
   const path = document.querySelector('.path');
   const stack = () => path.classList.toggle('is-deck', !calm.matches);

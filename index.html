@@ -14,15 +14,6 @@
 <link id="type" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=IBM+Plex+Sans:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=IBM+Plex+Sans:wght@400;700&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="style.css">
-<script>
-(root => {
-  const go = () => root.classList.remove('is-waiting');
-  root.classList.add('is-waiting');
-  const type = new Promise(r => document.getElementById('type').addEventListener('load', r))
-    .then(() => Promise.all([document.fonts.load('700 1em "Chakra Petch"', 'I’m'), document.fonts.load('1em "IBM Plex Sans"')]));
-  Promise.race([type, new Promise(r => setTimeout(r, 1200))]).then(go, go);
-})(document.documentElement);
-</script>
 </head>
 <body>
 <div class="sky" aria-hidden="true"><div class="sky__night"></div></div>
@@ -44,28 +35,7 @@
 <section class="hero">
   <div class="container">
     <div class="hero__head">
-      <h1 aria-label="I’m Edishin, your AI video editor with a marketer’s eye"><span>I’m Edishin,</span> <span>your AI video editor</span> <span>with a marketer’s eye</span></h1>
-      <script>
-      // Types the headline. Every letter holds its place from the start and only waits its turn, so nothing around it moves.
-      (h1 => {
-        let at = 350, key;
-        for (const line of h1.children) {
-          const keys = [...line.textContent].map(letter => {
-            const step = letter === ',' ? 340 : 65;
-            key = document.createElement('span');
-            key.className = 'key keep-motion';
-            key.textContent = letter;
-            key.style.cssText = `--at: ${at}ms; --step: ${step}ms`;
-            at += step;
-            return key;
-          });
-          line.setAttribute('aria-hidden', 'true');
-          line.replaceChildren(...keys);
-        }
-        key.classList.add('key--last');
-        h1.classList.add('is-typing');
-      })(document.currentScript.previousElementSibling);
-      </script>
+      <h1><span>I’m Edishin,</span> <span>your AI ads editor</span> <span>with a marketer’s eye</span></h1>
       <p class="hero__sub"><strong>You have 3 seconds before they scroll. I make them stay.</strong> I bring 5+ years in marketing to every ad I build with AI.</p>
       <div class="tools">
         <p id="tools">Tools I use</p>

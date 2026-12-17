@@ -1,5 +1,5 @@
 /* Hallmark · dark variation of ../portfolio, same content and layout · theme: custom, the film grade (teal light, orange playhead, blue-black room)
- * type: Chakra Petch, IBM Plex Sans · signature: the typed headline and the scrub bar that fills as the page scrolls */
+ * type: Chakra Petch, IBM Plex Sans · signature: the edge-to-edge headline and the scrub bar that fills as the page scrolls */
 /* Hallmark · waive 68 · all nine slots have a video and a cover in clips/ · the checker does not load video, so it sees them as empty */
 /* Hallmark · waive 72 · the client reviews run past both screen edges · the owner asked for a scrolling banner */
 /* Hallmark · answered F4 · the round button is the play control on the ad, not a second call to action */
@@ -57,7 +57,7 @@ p a:hover, li a:hover { text-decoration-line: underline; }
 .btn--go:hover { background: var(--color-ink); }
 
 /* Hero: the head, then the main ad and the thinking behind it */
-.hero { --fit: 14.86; --line-2: calc((min(100vw, var(--container)) - 2 * var(--gutter)) / var(--fit) * 1.05); --stage-min: 448px; --stage-gap: 80px; --stage-h: clamp(var(--stage-min), calc(100svh - 440px - var(--line-2) - var(--stage-gap)), 620px); padding-top: var(--space-xl); }
+.hero { --fit: 13.93; --line-2: calc((min(100vw, var(--container)) - 2 * var(--gutter)) / var(--fit) * 1.05); --stage-min: 448px; --stage-gap: 80px; --stage-h: clamp(var(--stage-min), calc(100svh - 440px - var(--line-2) - var(--stage-gap)), 620px); padding-top: var(--space-xl); }
 /* The headline is sized from the column, so its first line runs edge to edge (three lines on small screens).
    The video gives up the height of the second line, so the whole hero still fits on one screen */
 .hero__head { container-type: inline-size; }
@@ -186,25 +186,14 @@ blockquote { margin: 0; }
 .contact__help { color: var(--color-muted); }
 
 /* Motion. Under reduced motion the ads still grow and the background still changes colour, but nothing slides, drifts or plays by itself.
-   1 the headline types itself, letter by letter, with a cursor; everything else on the first screen is simply there.
-     Letters only appear, nothing moves, so it also runs under reduced motion (the owner's choice) */
-.key { position: relative; }
-.is-typing .key { animation: key 1ms var(--at) backwards; }
-.key::after { content: ""; position: absolute; left: calc(100% + 0.03em); top: 0.18em; width: 0.06em; height: 0.9em; background: var(--color-accent-2); opacity: 0; }
-.is-typing .key::after { animation: cursor var(--step) var(--at); }
-.is-typing .key--last::after { animation: cursor-end 900ms var(--at) 3; }
-/* Typing waits for the typeface, 1.2 s at most (see the script in the head), so the letters never change shape */
-.is-waiting .is-typing .key, .is-waiting .is-typing .key::after, .is-typing.is-held .key, .is-typing.is-held .key::after { animation-play-state: paused; }
-@keyframes key { from { opacity: 0; } }
-@keyframes cursor { from, to { opacity: 1; } }
-@keyframes cursor-end { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
-/* 2 the three cards wait as one deck and slide out from under each other when the visitor reaches them */
+   The headline is simply there, with no typing (the owner's choice) */
+/* 1 the three cards wait as one deck and slide out from under each other when the visitor reaches them */
 .path li + li { transition: transform 950ms var(--ease-out); }
 .path li:nth-child(3) { transition-delay: 120ms; }
 .path.is-deck li { transition: none; }
 .path.is-deck li:nth-child(2) { transform: translateX(calc(-100% + 2 * var(--lap))); }
 .path.is-deck li:nth-child(3) { transform: translateX(calc(-200% + 3 * var(--lap))); }
-/* 3 under the pointer an ad grows by 20% and plays silently: the cover fades to the clip and back */
+/* 2 under the pointer an ad grows by 20% and plays silently: the cover fades to the clip and back */
 @media (hover: hover) and (pointer: fine) {
   .screen { transform-origin: 50% 30%; transition: transform 380ms var(--ease-out), z-index 0s 380ms; }
   .screen:hover { z-index: var(--z-raised); transform: scale(1.2); transition-delay: 0s; }
@@ -231,7 +220,7 @@ blockquote { margin: 0; }
 @media (max-width: 60rem) {
   .contact__in { grid-template-columns: minmax(0, 1fr); }
   .contact__form { grid-column: auto; }
-  .hero { --fit: 10.3; }
+  .hero { --fit: 10.16; }
   .tools ul { max-width: 38rem; }
   .hero h1 > span { display: block; }
   .stage { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); min-height: 0; gap: var(--space-xl) var(--gap-columns); align-items: center; }
