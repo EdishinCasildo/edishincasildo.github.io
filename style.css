@@ -105,7 +105,7 @@ p a:hover, li a:hover { text-decoration-line: underline; }
 .head .lead { max-width: 68ch; margin-top: var(--space-md); text-wrap: balance; }
 .reel { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-2xl) var(--gap-columns); margin: var(--space-xl) 0 0; padding: 0; list-style: none; }
 /* 9:16 next to 16:9 at one height: the wide track is (16/9) / (9/16) = 3.16 times as wide */
-.reel--mixed { grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 3.16fr); }
+.reel--mixed { grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 3.16fr); }
 .reel--pair { grid-template-columns: minmax(0, 1fr) minmax(0, 3.16fr); }
 .screen--wide { aspect-ratio: 16 / 9; }
 .reel p:not(.slate) { margin-top: var(--space-sm); color: var(--color-ink-2); }
@@ -230,14 +230,14 @@ blockquote { margin: 0; }
   .think h2, .think dl { grid-column: 1 / -1; }
   .think dl { margin-top: calc(-1 * var(--space-md)); }
   .reel { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md); }
-  .reel--mixed { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-sm); }
+  .reel--mixed { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .reel .wide { grid-column: 1 / -1; }
   .reel--pair { grid-template-columns: minmax(0, 1fr) minmax(0, 3.16fr); }
   .reel--pair .wide { grid-column: auto; }
   .reel--pair .play { left: var(--space-xs); bottom: var(--space-xs); width: 44px; height: 44px; }
   /* Near the edge of a small window an ad grows inward; the full-width one only as far as the margin */
-  .reel:not(.reel--mixed) li:nth-child(odd) .screen, .reel--mixed li:nth-child(1) .screen { transform-origin: 0 30%; }
-  .reel:not(.reel--mixed) li:nth-child(even) .screen, .reel--mixed li:nth-child(3) .screen { transform-origin: 100% 30%; }
+  .reel:not(.reel--mixed) li:nth-child(odd) .screen, .reel--mixed li:nth-child(odd):not(.wide) .screen { transform-origin: 0 30%; }
+  .reel:not(.reel--mixed) li:nth-child(even) .screen, .reel--mixed li:nth-child(even) .screen { transform-origin: 100% 30%; }
   .reel .wide .screen { transform-origin: 50% 50%; }
   .stage > .screen { transform-origin: 38% 50%; }
   @media (hover: hover) and (pointer: fine) { .reel .wide .screen:hover { transform: scale(1.04); } }
